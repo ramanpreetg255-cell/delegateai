@@ -1,0 +1,5 @@
+streamlit
+openai
+pymongo[src]
+elevenlabs
+python-dotenv
